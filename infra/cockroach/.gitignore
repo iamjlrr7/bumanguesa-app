@@ -1,0 +1,23 @@
+# Entorno virtual
+.venv/
+venv/
+env/
+
+# Archivos de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+
+# Archivos de logs
+*.log
+
+# Configuración local
+*.env
+
+# Archivos de VSCode
+.vscode/
+
+# Archivos de Docker
+*.pid
